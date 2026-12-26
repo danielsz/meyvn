@@ -12,25 +12,27 @@ Look [[https://danielsz.github.io/meyvn][here]] for documentation.
 ***** Install
 
 #+begin_src clojure
-clj -Sdeps '{:deps {org.meyvn/meyvn-installer {:mvn/version "1.7.2"}}}' -M -m meyvn-installer.core
+$ clj -Sdeps '{:deps {org.meyvn/meyvn-installer {:mvn/version "1.7.2"}}}' -M -m meyvn-installer.core
 #+end_src
 
 ***** New project
 
+In the terminal, run ~myvn -t~ or just ~myvn~ for a TUI.
+
 #+begin_src sh
-myvn -t
+$ myvn -t
 #+end_src
 
-In the terminal, run the above or just ~myvn~ for a TUI.
 
 ***** MCP
+
+Add Meyvn's mcp to your agentic environment:
 
 #+begin_src sh
 myvn -x mcp
 #+end_src
 
 
-Add Meyvn's mcp to your agentic environment
 
 ** Video tutorial
 
