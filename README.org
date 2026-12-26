@@ -7,7 +7,7 @@ Look [[https://danielsz.github.io/meyvn][here]] for documentation.
 
 1. Install
 2. Create a new project based off of a template
-3, Plug Meyvn's mcp server in your agentic environment
+3. Plug Meyvn's mcp server in your agentic environment
 
 ***** Install
 
