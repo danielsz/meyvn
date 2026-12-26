@@ -5,6 +5,35 @@ Look [[https://danielsz.github.io/meyvn][here]] for documentation.
 
 ** Quickstart
 
+1. Install
+2. Create a new project based off of a template
+3, Plug Meyvn's mcp server in your agentic environment
+
+***** Install
+
+#+begin_src clojure
+clj -Sdeps '{:deps {org.meyvn/meyvn-installer {:mvn/version "1.7.2"}}}' -M -m meyvn-installer.core
+#+end_src
+
+***** New project
+
+#+begin_src sh
+myvn -t
+#+end_src
+
+In the terminal, run the above or just ~myvn~ for a TUI.
+
+***** MCP
+
+#+begin_src sh
+myvn -x mcp
+#+end_src
+
+
+Add Meyvn's mcp to your agentic environment
+
+** Video tutorial
+
 A “Hello, World” workflow with Meyvn.
 
 #+HTML: <a href="http://www.youtube.com/watch?feature=player_embedded&v=9q5g-HqpytU" target="_blank"><img src="http://img.youtube.com/vi/9q5g-HqpytU/0.jpg" alt="Interactive programming" width="560" height="315" border="10" /></a> 
