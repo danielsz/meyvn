@@ -38,43 +38,43 @@ At this point, your model should be fluent in Meyvn.
 
 * Starter templates
 
-From a zero-dependency command-line app to a full-stack
-ClojureScript/React web app, Meyvn’s six starter templates give
-beginners a real project to learn from. Every generated project
-includes a project-guide skill at
-.agents/skills/project-guide/SKILL.md, so AI assistants and the Meyvn
-MCP server can explain its layout, commands, and conventions.
+From a zero-dependency command-line app to a full-stack ClojureScript/React
+web app, Meyvn's six starter templates give beginners a real project to learn
+from. Every generated project includes a project-guide skill at
+~.agents/skills/project-guide/SKILL.md~, so AI assistants and the Meyvn MCP
+server can explain its layout, commands, and conventions.
 
+- *Hello Meyvn* (~template-hellomeyvn~) — The smallest possible Meyvn
+  project: one Clojure namespace, a greeting ~-main~, and no dependencies yet.
+  A clean starting point for learning how ~deps.edn~ and ~meyvn.edn~ fit
+  together, how to start an nREPL, enable tests, and build and run an uberjar
+  with ~myvn~.
 
-Templates
+- *Hello Meyvn with Logging* (~template-hellomeyvnwithlog~) — The same minimal
+  command-line app, with ~clojure.tools.logging~ and a Logback configuration
+  under ~resources/~. It shows how dependencies, resources, and logging are
+  wired into a real Meyvn build without any web complexity.
 
-- Hello Meyvn (template-hellomeyvn) — The smallest possible Meyvn
-project: one Clojure namespace, a greeting -main, and no dependencies
-yet. A clean starting point for learning how deps.edn and meyvn.edn
-fit together, how to start an nREPL, enable tests, and build and run
-an uberjar with myvn.
+- *Hello Meyvn Web* (~template-hellomeyvnweb~) — A minimal full-stack
+  single-page app: Ring + Reitit + Undertow backend, component system, shared
+  ~.cljc~ routes, and a ClojureScript React frontend compiled with Figwheel and
+  hicada. A good first web project for learning client/server routing, hot
+  reload, adding pages and endpoints, and packaging a SPA as an uberjar.
 
-- Hello Meyvn with Logging (template-hellomeyvnwithlog) — The same
-minimal command-line app, with clojure.tools.logging and a Logback
-configuration under resources/. It shows how dependencies,
-resources, and logging are wired into a real Meyvn build without any
-web complexity.
+- *React* (~template-react~) — A rich full-stack ClojureScript React
+  playground using cljsjs React and Figwheel: plain hooks, component demos,
+  shared routing, Sente WebSockets, session login, and file upload. Best for
+  exploring React patterns and real client/server interaction thoroughly
+  without bringing npm into the picture.
 
-- Hello Meyvn Web (template-hellomeyvnweb) — A minimal full-stack
-single-page app: Ring + Reitit + Undertow backend, component system,
-shared .cljc routes, and a ClojureScript React frontend compiled
-with Figwheel and hicada. A good first web project for learning
-client/server routing, hot reload, adding pages and endpoints, and
-packaging a SPA as an uberjar.
+- *React with npm* (~template-react-npm~) — The same rich
+  React/ClojureScript demo built around npm React 19, shadow-cljs, and
+  webpack, with Figwheel/cljs.main alternatives and documented Clojure +
+  ClojureScript REPL workflows. A practical starting point for modern web
+  development with the npm ecosystem.
 
-- React (template-react) — A rich full-stack ClojureScript React
-playground using cljsjs React and Figwheel: plain hooks, component
-demos, shared routing, Sente WebSockets, session login, and file
-upload. Best for exploring React patterns and real client/server
-interaction thoroughly without bringing npm into the picture.
-
-- React with npm (template-react-npm) — The same rich
-React/ClojureScript demo built around npm React 19, shadow-cljs, and
-webpack, with Figwheel/cljs.main alternatives and documented
-Clojure + ClojureScript REPL workflows. A practical starting point
-for modern web development with the npm ecosystem.
+- *daisyUI React with npm* (~template-daisyui-react-npm~) — The npm-based React
+  stack extended with Tailwind CSS 4 and daisyUI, including a Tailwind watcher
+  and daisyUI plugin configuration. For users who want a modern utility-first
+  CSS foundation while exploring ClojureScript React, hooks, routing,
+  WebSockets, and the dual clj/cljs REPL workflow.
