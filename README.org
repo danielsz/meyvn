@@ -32,10 +32,49 @@ Add Meyvn's mcp to your agentic environment:
 myvn -x mcp
 #+end_src
 
+At this point, your model should be fluent in Meyvn. 
 
 
-** Video tutorial
 
-A “Hello, World” workflow with Meyvn.
+* Starter templates
 
-#+HTML: <a href="http://www.youtube.com/watch?feature=player_embedded&v=9q5g-HqpytU" target="_blank"><img src="http://img.youtube.com/vi/9q5g-HqpytU/0.jpg" alt="Interactive programming" width="560" height="315" border="10" /></a> 
+From a zero-dependency command-line app to a full-stack
+ClojureScript/React web app, Meyvn’s six starter templates give
+beginners a real project to learn from. Every generated project
+includes a project-guide skill at
+.agents/skills/project-guide/SKILL.md, so AI assistants and the Meyvn
+MCP server can explain its layout, commands, and conventions.
+
+
+Templates
+
+- Hello Meyvn (template-hellomeyvn) — The smallest possible Meyvn
+project: one Clojure namespace, a greeting -main, and no dependencies
+yet. A clean starting point for learning how deps.edn and meyvn.edn
+fit together, how to start an nREPL, enable tests, and build and run
+an uberjar with myvn.
+
+- Hello Meyvn with Logging (template-hellomeyvnwithlog) — The same
+minimal command-line app, with clojure.tools.logging and a Logback
+configuration under resources/. It shows how dependencies,
+resources, and logging are wired into a real Meyvn build without any
+web complexity.
+
+- Hello Meyvn Web (template-hellomeyvnweb) — A minimal full-stack
+single-page app: Ring + Reitit + Undertow backend, component system,
+shared .cljc routes, and a ClojureScript React frontend compiled
+with Figwheel and hicada. A good first web project for learning
+client/server routing, hot reload, adding pages and endpoints, and
+packaging a SPA as an uberjar.
+
+- React (template-react) — A rich full-stack ClojureScript React
+playground using cljsjs React and Figwheel: plain hooks, component
+demos, shared routing, Sente WebSockets, session login, and file
+upload. Best for exploring React patterns and real client/server
+interaction thoroughly without bringing npm into the picture.
+
+- React with npm (template-react-npm) — The same rich
+React/ClojureScript demo built around npm React 19, shadow-cljs, and
+webpack, with Figwheel/cljs.main alternatives and documented
+Clojure + ClojureScript REPL workflows. A practical starting point
+for modern web development with the npm ecosystem.
